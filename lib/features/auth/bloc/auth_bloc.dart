@@ -21,15 +21,15 @@ class AuthBloc extends Bloc<AuthEvent, AuthState> {
     LoginRequested event,
     Emitter<AuthState> emit,
   ) async {
-    emit(AuthLoading()); // tell UI to show spinner
+    emit(AuthLoading()); 
     try {
       final user = await _authRepository.login(
         email: event.email,
         password: event.password,
       );
-      emit(AuthSuccess(user: user)); // tell UI login worked
+      emit(AuthSuccess(user: user)); 
     } catch (e) {
-      emit(AuthError(message: e.toString())); // tell UI show error
+      emit(AuthError(message: e.toString())); 
     }
   }
 

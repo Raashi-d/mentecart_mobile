@@ -12,7 +12,6 @@ class UserModel {
   });
 
   // Convert JSON map from API response into UserModel object
-  // Called like: UserModel.fromJson(response.data)
   factory UserModel.fromJson(Map<String, dynamic> json) {
     return UserModel(
       id: json['user']['id'],

@@ -36,7 +36,6 @@ class BookingModel {
   }
 
   // Color coding for status badges
-  // Used in UI to show green/orange/red badges
   bool get isConfirmed => status == 'confirmed';
   bool get isCancelled => status == 'cancelled';
   bool get isCompleted => status == 'completed';
